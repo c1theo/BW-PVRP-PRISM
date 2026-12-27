@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use BW-PVRP-PRISM or its verified Cordeau PVRP certificates, please cite this work."
+type: software
+title: "BW-PVRP-PRISM: Pure Clean-Room Native C++20 Cooperative Multi-Day HGS-PVRP, Unified Cross-Day SWAP*, Atomic Pattern-Reassignment, and Split-String Ruin Across ALL 42 Official Cordeau Benchmarks"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: "2026-12-27"
+license: "MIT"
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-PVRP-PRISM"
+keywords:
+  - "periodic-vehicle-routing"
+  - "pvrp"
+  - "cordeau-benchmarks"
+  - "hybrid-genetic-search"
+  - "combinatorial-optimization"
+  - "cpp20"

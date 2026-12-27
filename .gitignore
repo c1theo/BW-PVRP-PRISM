@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.exe
+bw_pvrp_prism
+data/cordeau/
+data/cordeau_res/
+data/*.zip
